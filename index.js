@@ -1,5 +1,6 @@
 const a = 10;
 const b = 30;
-const d = 5
-const c = a + b + d;
+const d = 56;
+const e = 21;
+const c = a + b + d + e;
 console.log(c);
